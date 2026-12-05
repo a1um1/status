@@ -4,17 +4,17 @@
     "url": "https://m3ow.xyz",
     "icon": "https://icons.duckduckgo.com/ip3/m3ow.xyz.ico",
     "slug": "m3ow-xyz",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 2310,
-    "timeDay": 1256,
-    "timeWeek": 1427,
-    "timeMonth": 2328,
-    "timeYear": 2310,
+    "time": 2405,
+    "timeDay": 10260,
+    "timeWeek": 3696,
+    "timeMonth": 2319,
+    "timeYear": 2405,
     "dailyMinutesDown": {}
   }
 ]
